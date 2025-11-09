@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../../core/providers/location_provider.dart';
-import 'location_residents_screen.dart'; // <-- VAI DAR ERRO AQUI
+import 'location_residents_screen.dart';
 
 class LocationListScreen extends StatefulWidget {
   const LocationListScreen({super.key});
